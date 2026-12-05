@@ -3,24 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|c:\\users\\david\\desktop\\c#\\c# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|solutionrelative:maxi-movie-mvc\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|c:\\users\\david\\desktop\\c#\\c# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|solutionrelative:maxi-movie-mvc\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|c:\\users\\david\\desktop\\c#\\c# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|solutionrelative:maxi-movie-mvc\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|c:\\users\\david\\desktop\\c#\\c# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\models\\plataforma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|solutionrelative:maxi-movie-mvc\\models\\plataforma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|c:\\users\\david\\desktop\\c#\\c# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|solutionrelative:maxi-movie-mvc\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|c:\\users\\david\\desktop\\c#\\c# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63CDC69F-9A16-0ADE-6C37-CB159D59C12E}|maxi-movie-mvc\\maxi-movie-mvc.csproj|solutionrelative:maxi-movie-mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,70 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Usuario.cs",
-              "RelativeDocumentMoniker": "maxi-movie-mvc\\Models\\Usuario.cs",
-              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Usuario.cs",
-              "RelativeToolTip": "maxi-movie-mvc\\Models\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Program.cs",
+              "RelativeDocumentMoniker": "maxi-movie-mvc\\Program.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Program.cs",
+              "RelativeToolTip": "maxi-movie-mvc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T22:12:01.073Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Pelicula.cs",
-              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Pelicula.cs",
-              "RelativeDocumentMoniker": "maxi-movie-mvc\\Models\\Pelicula.cs",
-              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Pelicula.cs",
-              "RelativeToolTip": "maxi-movie-mvc\\Models\\Pelicula.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T22:09:44.109Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Review.cs",
-              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Review.cs",
-              "RelativeDocumentMoniker": "maxi-movie-mvc\\Models\\Review.cs",
-              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Review.cs",
-              "RelativeToolTip": "maxi-movie-mvc\\Models\\Review.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T22:05:40.886Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Plataforma.cs",
-              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Plataforma.cs",
-              "RelativeDocumentMoniker": "maxi-movie-mvc\\Models\\Plataforma.cs",
-              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Plataforma.cs",
-              "RelativeToolTip": "maxi-movie-mvc\\Models\\Plataforma.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T22:58:25.675Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Genero.cs",
-              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Genero.cs",
-              "RelativeDocumentMoniker": "maxi-movie-mvc\\Models\\Genero.cs",
-              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Models\\Genero.cs",
-              "RelativeToolTip": "maxi-movie-mvc\\Models\\Genero.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T22:58:04.278Z",
+              "WhenOpened": "2026-12-05T22:35:10.04Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace maxi_movie_mvc.Migrations
 {
     /// <inheritdoc />
-    public partial class initialmigration : Migration
+    public partial class migracioninicial : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -225,8 +225,7 @@ namespace maxi_movie_mvc.Migrations
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
-                    UsuarioId = table.Column<int>(type: "int", nullable: false),
-                    UsuarioId1 = table.Column<string>(type: "nvarchar(450)", nullable: true),
+                    UsuarioId = table.Column<string>(type: "nvarchar(450)", nullable: false),
                     PeliculaId = table.Column<int>(type: "int", nullable: false),
                     Fecha = table.Column<DateTime>(type: "datetime2", nullable: false)
                 },
@@ -234,10 +233,11 @@ namespace maxi_movie_mvc.Migrations
                 {
                     table.PrimaryKey("PK_Favoritos", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_Favoritos_AspNetUsers_UsuarioId1",
-                        column: x => x.UsuarioId1,
+                        name: "FK_Favoritos_AspNetUsers_UsuarioId",
+                        column: x => x.UsuarioId,
                         principalTable: "AspNetUsers",
-                        principalColumn: "Id");
+                        principalColumn: "Id",
+                        onDelete: ReferentialAction.Cascade);
                     table.ForeignKey(
                         name: "FK_Favoritos_Peliculas_PeliculaId",
                         column: x => x.PeliculaId,
@@ -321,9 +321,9 @@ namespace maxi_movie_mvc.Migrations
                 column: "PeliculaId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_Favoritos_UsuarioId1",
+                name: "IX_Favoritos_UsuarioId",
                 table: "Favoritos",
-                column: "UsuarioId1");
+                column: "UsuarioId");
 
             migrationBuilder.CreateIndex(
                 name: "IX_Peliculas_GeneroId",

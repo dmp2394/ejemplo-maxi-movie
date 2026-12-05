@@ -12,8 +12,8 @@ using maxi_movie_mvc.Data;
 namespace maxi_movie_mvc.Migrations
 {
     [DbContext(typeof(MovieDbContext))]
-    [Migration("20261205222504_initial migration")]
-    partial class initialmigration
+    [Migration("20261205223929_migracion inicial")]
+    partial class migracioninicial
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -172,17 +172,15 @@ namespace maxi_movie_mvc.Migrations
                     b.Property<int>("PeliculaId")
                         .HasColumnType("int");
 
-                    b.Property<int>("UsuarioId")
-                        .HasColumnType("int");
-
-                    b.Property<string>("UsuarioId1")
+                    b.Property<string>("UsuarioId")
+                        .IsRequired()
                         .HasColumnType("nvarchar(450)");
 
                     b.HasKey("Id");
 
                     b.HasIndex("PeliculaId");
 
-                    b.HasIndex("UsuarioId1");
+                    b.HasIndex("UsuarioId");
 
                     b.ToTable("Favoritos");
                 });
@@ -458,7 +456,9 @@ namespace maxi_movie_mvc.Migrations
 
                     b.HasOne("maxi_movie_mvc.Models.Usuario", "Usuario")
                         .WithMany("PeliculasFavoritas")
-                        .HasForeignKey("UsuarioId1");
+                        .HasForeignKey("UsuarioId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
                     b.Navigation("Pelicula");
 
