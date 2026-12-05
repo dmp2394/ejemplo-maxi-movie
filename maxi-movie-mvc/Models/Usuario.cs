@@ -13,6 +13,8 @@ namespace maxi_movie_mvc.Models
         [StringLength(50)]
         public string Apellido { get; set; }
         
+
+
         [DataType(DataType.Date)]
         public DateTime FechaNacimiento { get; set; }
         
