@@ -31,6 +31,6 @@ namespace maxi_movie_mvc.Models
         public int PromedioRating { get; set; }
 
         public List<Review>? ListaReviews { get; set; }
-        public List<Favorito> UsuariosFavorito { get; set; }
+        public List<Favorito>? UsuariosFavorito { get; set; }
     }
 }

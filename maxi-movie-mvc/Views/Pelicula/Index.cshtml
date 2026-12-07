@@ -1,0 +1,87 @@
+@model IEnumerable<maxi_movie_mvc.Models.Pelicula>
+
+@{
+    ViewData["Title"] = "Películas";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.4/css/dataTables.bootstrap5.min.css" />
+}
+
+<h1>Películas</h1>
+
+<p>
+    <a asp-action="Create">Crear película</a>
+</p>
+<table id="peliculasTable" class="table table-striped table-hover align-middle">
+    <thead>
+        <tr>
+            <th>Imágen</th>
+            <th>
+                @Html.DisplayNameFor(model => model.Titulo)
+            </th>
+            <th>Género</th>
+            <th>Plataforma</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                <img src="@item.PosterUrlPortada" height="50" alt="Póster de @item.Titulo" />
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Titulo)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Genero.Descripcion)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Plataforma.Nombre)
+            </td>
+            
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+
+@section Scripts {
+    <script src="https://cdn.datatables.net/2.3.4/js/dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/2.3.4/js/dataTables.bootstrap5.min.js"></script>
+    <script>
+        $(function () {
+            $('#peliculasTable').DataTable({
+                order: [[1, 'asc']],
+                pageLength: 5,
+                lengthMenu: [5, 10, 25, 50, 100],
+                columnDefs: [
+                    { orderable: false, targets: [0, 4] },
+                    { searchable: false, targets: 4 }
+                ],
+                language: {
+                    emptyTable: 'No hay películas disponibles',
+                    info: 'Mostrando _START_ a _END_ de _TOTAL_ películas',
+                    infoEmpty: 'Mostrando 0 a 0 de 0 películas',
+                    infoFiltered: '(filtrado de _MAX_ películas en total)',
+                    lengthMenu: 'Mostrar _MENU_ películas',
+                    loadingRecords: 'Cargando...',
+                    processing: 'Procesando...',
+                    search: 'Buscar:',
+                    zeroRecords: 'No se encontraron películas',
+                    paginate: {
+                        first: 'Primera',
+                        last: 'Última',
+                        next: 'Siguiente',
+                        previous: 'Anterior'
+                    }
+                }
+            });
+        });
+    </script>
+}

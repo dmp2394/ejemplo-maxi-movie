@@ -1,8 +1,73 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@model List<Pelicula>
+
+@{
+	ViewData["Title"] = "Películas";
+	var busqueda = @ViewBag.TxtBusqueda ?? "";
+	var paginaActual = ViewBag.Pagina ?? 1;
+	var totalPaginas = ViewBag.TotalPaginas ?? 1;
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+@* filtros *@
+
+<form method="get">
+	<div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+		<div class="input-group w-auto flex-grow-1 flex-lg-grow-0 col-lg-5 me-auto">
+			<button type="submit" class="btn-outline input-group-text" id="button-addon">Buscar</button>
+			<input name="txtBusqueda" value="@busqueda" class="form-control" placeholder="Buscar películas..." aria-label="Buscar películas" />
+		</div>
+
+		<div class="dropdown">
+			<select name="generoId" asp-items="@ViewBag.GeneroId" class="form-select-lg" onchange="this.form.submit()">Género</select>
+		</div>
+		<div class="dropdown">
+			
+		</div>
+		<div class="dropdown">
+			
+		</div>
+
+		<div class="btn-group" role="group" aria-label="Tipo de vista">
+			
+		</div>
+	</div>
+</form>
+
+@* peliculas *@
+<div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 g-3">
+	@foreach (Pelicula pelicula in Model)
+	{
+		<div class="col">
+			<div class="card h-100 border-0 shadow-sm bg-body-secondary overflow-hidden">
+				<a href="#" class="ratio ratio-1x1">
+					<img src="@pelicula.PosterUrlPortada" alt="Poster de @pelicula.Titulo" />
+				</a>
+				<div class="card-body p-2">
+					<h2 class="card-title small fw-bold mb-1">@pelicula.Titulo</h2>
+					<div class="small"><span class="text-warning">☆</span> @pelicula.PromedioRating</div>
+				</div>
+			</div>
+		</div>
+	}
+</div>
+
+@* paginado *@
+<div class="mt-4" aria-label="Paginado de películas">
+	<ul class="pagination justify-content-center">
+
+		<li class="page-item @(paginaActual <= 1 ? "disabled" : "")">
+			<a class="page-link" asp-action="Index" asp-route-pagina="@(paginaActual - 1)" asp-route-txtBusqueda="@busqueda" aria-label="Anterior">&laquo;</a>
+		</li>
+
+		@for (int i = 1; i <= totalPaginas; i++)
+		{
+			<li class="page-item @(i == paginaActual ? "active" : "")">
+				<a class="page-link" asp-action="Index" asp-route-pagina="@i" asp-route-txtBusqueda="@busqueda">@i</a>
+			</li>
+		}
+
+		<li class="page-item @(paginaActual >= totalPaginas ? "disabled" : "")">
+			<a class="page-link" asp-action="Index" asp-route-pagina="@(paginaActual + 1)" asp-route-txtBusqueda="@busqueda" aria-label="Siguiente">&raquo;</a>
+		</li>
+
+	</ul>
 </div>
