@@ -2,32 +2,40 @@
 
 @{
 	ViewData["Title"] = "Películas";
-	var busqueda = @ViewBag.TxtBusqueda ?? "";
+	var busqueda = ViewBag.TxtBusqueda ?? "";
 	var paginaActual = ViewBag.Pagina ?? 1;
 	var totalPaginas = ViewBag.TotalPaginas ?? 1;
+	
+	var generoId = ViewBag.GeneroId ?? 0;
+	var generos = ViewBag.Generos as SelectList;
+	
+	var plataformaId = ViewBag.PlataformaId ?? 0;
+	var plataformas = ViewBag.Plataformas as SelectList;
 }
 
 @* filtros *@
 
 <form method="get">
 	<div class="d-flex flex-wrap align-items-center gap-2 mb-4">
-		<div class="input-group w-auto flex-grow-1 flex-lg-grow-0 col-lg-5 me-auto">
+		<div class="input-group w-auto flex-grow-1 me-auto">
 			<button type="submit" class="btn-outline input-group-text" id="button-addon">Buscar</button>
 			<input name="txtBusqueda" value="@busqueda" class="form-control" placeholder="Buscar películas..." aria-label="Buscar películas" />
 		</div>
 
 		<div class="dropdown">
-			<select name="generoId" asp-items="@ViewBag.GeneroId" class="form-select-lg" onchange="this.form.submit()">Género</select>
+			<select name="generoId" asp-items="@generos" class="form-select" onchange="this.form.submit()">
+				Género
+			</select>
 		</div>
 		<div class="dropdown">
-			
+			<select name="plataformaId" asp-items="@plataformas" class="form-select" onchange="this.form.submit()">
+				Plataforma
+			</select>
 		</div>
 		<div class="dropdown">
-			
 		</div>
 
 		<div class="btn-group" role="group" aria-label="Tipo de vista">
-			
 		</div>
 	</div>
 </form>
@@ -55,18 +63,31 @@
 	<ul class="pagination justify-content-center">
 
 		<li class="page-item @(paginaActual <= 1 ? "disabled" : "")">
-			<a class="page-link" asp-action="Index" asp-route-pagina="@(paginaActual - 1)" asp-route-txtBusqueda="@busqueda" aria-label="Anterior">&laquo;</a>
+			<a class="page-link" asp-action="Index" asp-route-pagina="@(paginaActual - 1)"
+			   asp-route-txtBusqueda="@busqueda"
+			   asp-route-generoId="@generoId"
+			   asp-route-plataformaId="@plataformaId"
+			   aria-label="Anterior">&laquo;</a>
 		</li>
 
 		@for (int i = 1; i <= totalPaginas; i++)
 		{
 			<li class="page-item @(i == paginaActual ? "active" : "")">
-				<a class="page-link" asp-action="Index" asp-route-pagina="@i" asp-route-txtBusqueda="@busqueda">@i</a>
+				<a class="page-link" asp-action="Index"
+				   asp-route-pagina="@i"
+				   asp-route-txtBusqueda="@busqueda"
+				   asp-route-generoId="@generoId"
+				   asp-route-plataformaId="@plataformaId">@i</a>
 			</li>
 		}
 
 		<li class="page-item @(paginaActual >= totalPaginas ? "disabled" : "")">
-			<a class="page-link" asp-action="Index" asp-route-pagina="@(paginaActual + 1)" asp-route-txtBusqueda="@busqueda" aria-label="Siguiente">&raquo;</a>
+			<a class="page-link" asp-action="Index"
+			   asp-route-pagina="@(paginaActual + 1)"
+			   asp-route-txtBusqueda="@busqueda"
+			   asp-route-generoId="@generoId"
+			   asp-route-plataformaId="@plataformaId"
+			   aria-label="Siguiente">&raquo;</a>
 		</li>
 
 	</ul>

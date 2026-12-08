@@ -18,22 +18,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "maxi-movie-mvc\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "maxi-movie-mvc\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACcAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T17:54:12.746Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -42,9 +28,25 @@
               "RelativeDocumentMoniker": "maxi-movie-mvc\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "maxi-movie-mvc\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAABGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-07T16:27:51.247Z",
+              "WhenOpened": "2026-12-07T21:01:00.487Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "maxi-movie-mvc\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\C#\\C# nivel 4\\ejemplo-maxi-movie\\maxi-movie-mvc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "maxi-movie-mvc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwEcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T21:02:22.929Z",
+              "IsPinned": true,
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
